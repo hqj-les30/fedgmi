@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data and results (downloaded datasets, cached index files, experiment outputs)
+/data/
+/result/
+/saved_models/
